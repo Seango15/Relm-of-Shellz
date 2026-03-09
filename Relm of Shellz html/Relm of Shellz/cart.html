@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="paypal-client-id" content="AW-H1-_DvQoocCAdhxXt_GXY0TIyZ_Wr8euq9YBzORAK_6dnSO7VI4JlBThKha7hwz9vgNnZqJ-irOYA" />
+  <title>Cart | Relm of Shellz</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Scrolling Header -->
+  <div class="scrolling-header">
+      <span>Welcome to the Relm of Shellz — Explore Our Unique Artworks and Prints!</span>
+  </div>
+
+  <!-- Navigation Header -->
+  <header>
+    <div class="nav-container">
+      <h1>Relm of Shellz</h1>
+      <nav>
+        <ul class="nav-menu">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="art-prints.html">Art Prints</a></li>
+          <li><a href="art-prints1.html">Gallery</a></li>
+          <li><a href="paint-and-sip.html">Paint &amp; Sip</a></li>
+          <li><a href="https://relmofshellz.blogspot.com/" target="_blank" rel="noopener noreferrer">Blog</a></li>
+          <li><a href="original-glass-art.html">Original Glass Art</a></li>
+          <li><a href="cart.html" class="active">Cart</a></li>
+        </ul>
+      </nav>
+      <button class="menu-toggle">☰</button>
+    </div>
+  </header>
+
+  <!-- Cart Section -->
+  <section class="cart-section">
+    <h2>Your Cart</h2>
+    <div id="cart-items"></div>
+    <h3>Total: $<span id="cart-total">0</span></h3>
+    <div class="checkout-actions">
+      <button type="button" id="open-checkout-modal" class="checkout-trigger">Checkout with PayPal</button>
+      <button type="button" id="open-card-checkout-modal" class="checkout-trigger checkout-trigger-alt">Checkout with Debit Card</button>
+    </div>
+  </section>
+
+  <div id="checkout-modal" class="checkout-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="checkout-title">
+    <div class="checkout-modal-card">
+      <button type="button" id="close-checkout-modal" class="checkout-modal-close" aria-label="Close checkout">x</button>
+      <h2 id="checkout-title">Checkout</h2>
+      <div id="checkout-paypal-section">
+        <div id="paypal-button-container"></div>
+      </div>
+      <div id="checkout-card-section">
+        <div id="paypal-card-button-container"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer (consistent with other pages) -->
+  <footer>
+    <p>© 2026 Relm of Shellz</p>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    // Dynamically load PayPal SDK using client_id from meta tag
+    document.addEventListener('DOMContentLoaded', function() {
+      const checkoutModal = document.getElementById('checkout-modal');
+      const openCheckoutBtn = document.getElementById('open-checkout-modal');
+      const openCardCheckoutBtn = document.getElementById('open-card-checkout-modal');
+      const closeCheckoutBtn = document.getElementById('close-checkout-modal');
+      const checkoutTitle = document.getElementById('checkout-title');
+      const paypalSection = document.getElementById('checkout-paypal-section');
+      const cardSection = document.getElementById('checkout-card-section');
+      let paypalButtons = null;
+      let cardButtons = null;
+      let paypalButtonsRendered = false;
+      let cardButtonsRendered = false;
+
+      function closeCheckoutModal() {
+        if (!checkoutModal) return;
+        checkoutModal.classList.remove('open');
+        checkoutModal.setAttribute('aria-hidden', 'true');
+        document.body.style.overflow = '';
+      }
+
+      function setCheckoutMode(mode) {
+        if (!paypalSection || !cardSection || !checkoutTitle) return;
+        const isCardMode = mode === 'card';
+        paypalSection.style.display = isCardMode ? 'none' : 'block';
+        cardSection.style.display = isCardMode ? 'block' : 'none';
+        checkoutTitle.textContent = isCardMode ? 'Debit Card Checkout' : 'PayPal Checkout';
+      }
+
+      function removePayPalBranding() {
+        try {
+          const selectors = [
+            '.paypal-powered-by', '.paypal-badge', '.paypal-branding',
+            '[aria-label*="Powered by PayPal"]', '[title*="Powered by PayPal"]',
+            '.paypal-logo', '.paypal-poweredby'
+          ];
+          selectors.forEach(sel => {
+            document.querySelectorAll(sel).forEach(el => el.remove());
+          });
+
+          const containerIds = ['paypal-button-container', 'paypal-card-button-container'];
+          containerIds.forEach((containerId) => {
+            const container = document.getElementById(containerId);
+            if (!container) return;
+            const walker = document.createTreeWalker(container, NodeFilter.SHOW_ELEMENT, null);
+            let node;
+            while (node = walker.nextNode()) {
+              if (node && node.textContent && node.textContent.trim().includes('Powered by PayPal')) {
+                node.remove();
+              }
+            }
+          });
+        } catch (e) {
+          console.warn('removePayPalBranding failed', e);
+        }
+      }
+
+      function renderModalPaymentButtons() {
+        if (paypalButtons && !paypalButtonsRendered) {
+          paypalButtonsRendered = true;
+          paypalButtons.render('#paypal-button-container').then(() => {
+            removePayPalBranding();
+            setTimeout(removePayPalBranding, 500);
+          });
+        }
+
+        if (cardButtons && !cardButtonsRendered) {
+          cardButtonsRendered = true;
+          cardButtons.render('#paypal-card-button-container').then(() => {
+            removePayPalBranding();
+            setTimeout(removePayPalBranding, 500);
+          });
+        }
+      }
+
+      function openCheckoutModal(mode) {
+        const cart = getCart();
+        if (!cart.length) {
+          alert('Your cart is empty!');
+          return;
+        }
+        if (!checkoutModal) return;
+        setCheckoutMode(mode || 'paypal');
+        checkoutModal.classList.add('open');
+        checkoutModal.setAttribute('aria-hidden', 'false');
+        document.body.style.overflow = 'hidden';
+
+        renderModalPaymentButtons();
+      }
+
+      if (openCheckoutBtn) openCheckoutBtn.addEventListener('click', () => openCheckoutModal('paypal'));
+      if (openCardCheckoutBtn) openCardCheckoutBtn.addEventListener('click', () => openCheckoutModal('card'));
+      if (closeCheckoutBtn) closeCheckoutBtn.addEventListener('click', closeCheckoutModal);
+      if (checkoutModal) {
+        checkoutModal.addEventListener('click', (event) => {
+          if (event.target === checkoutModal) closeCheckoutModal();
+        });
+      }
+      document.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape') closeCheckoutModal();
+      });
+
+      const clientId = document.querySelector('meta[name="paypal-client-id"]')?.content || 'REPLACE_WITH_YOUR_CLIENT_ID';
+      const script = document.createElement('script');
+      script.src = `https://www.paypal.com/sdk/js?client-id=${clientId}&currency=USD&enable-funding=card`;
+      script.onload = function() {
+        paypalButtons = paypal.Buttons({
+          createOrder: function(data, actions) {
+            const cart = getCart();
+            if (cart.length === 0) {
+              alert('Your cart is empty!');
+              return Promise.reject(new Error('Empty cart'));
+            }
+            const total = cart.reduce((sum, item) => sum + (Number(item.price) * Number(item.quantity || 0)), 0).toFixed(2);
+            
+            // Convert cart items to format expected by /create_order endpoint
+            const items = cart.map(item => ({
+              id: item.id,
+              quantity: item.quantity
+            }));
+            
+            return fetch('/create_order', {
+              method: 'POST',
+              headers: {
+                'Content-Type': 'application/json'
+              },
+              body: JSON.stringify({ items: items, total: total, intent: 'CAPTURE' })
+            })
+            .then(res => res.json())
+            .then(data => {
+              if (data.error) {
+                alert('Error creating order: ' + data.error);
+                throw new Error(data.error);
+              }
+              return data.id; // Return PayPal order ID
+            });
+          },
+
+          onApprove: function(data, actions) {
+            return fetch('/complete_order', {
+              method: 'POST',
+              headers: {
+                'Content-Type': 'application/json'
+              },
+              body: JSON.stringify({ orderID: data.orderID })
+            })
+            .then(res => res.json())
+            .then(details => {
+              if (details.error) {
+                alert('Error capturing order: ' + details.error);
+                throw new Error(details.error);
+              }
+              alert('Transaction completed! Order ID: ' + details.id);
+              localStorage.removeItem('relm_cart'); // Clear cart after successful purchase
+              window.location.href = 'index.html'; // Redirect to home
+            });
+          },
+
+          onError: function(err) {
+            console.error('PayPal error:', err);
+            alert('An error occurred during checkout. Please try again.');
+          }
+        });
+
+        cardButtons = paypal.Buttons({
+          fundingSource: paypal.FUNDING.CARD,
+          style: {
+            layout: 'vertical',
+            shape: 'rect',
+            height: 45
+          },
+          createOrder: function(data, actions) {
+            const cart = getCart();
+            if (cart.length === 0) {
+              alert('Your cart is empty!');
+              return Promise.reject(new Error('Empty cart'));
+            }
+            const total = cart.reduce((sum, item) => sum + (Number(item.price) * Number(item.quantity || 0)), 0).toFixed(2);
+
+            const items = cart.map(item => ({
+              id: item.id,
+              quantity: item.quantity
+            }));
+
+            return fetch('/create_order', {
+              method: 'POST',
+              headers: {
+                'Content-Type': 'application/json'
+              },
+              body: JSON.stringify({ items: items, total: total, intent: 'CAPTURE' })
+            })
+            .then(res => res.json())
+            .then(data => {
+              if (data.error) {
+                alert('Error creating order: ' + data.error);
+                throw new Error(data.error);
+              }
+              return data.id;
+            });
+          },
+          onApprove: function(data, actions) {
+            return fetch('/complete_order', {
+              method: 'POST',
+              headers: {
+                'Content-Type': 'application/json'
+              },
+              body: JSON.stringify({ orderID: data.orderID })
+            })
+            .then(res => res.json())
+            .then(details => {
+              if (details.error) {
+                alert('Error capturing order: ' + details.error);
+                throw new Error(details.error);
+              }
+              alert('Transaction completed! Order ID: ' + details.id);
+              localStorage.removeItem('relm_cart');
+              window.location.href = 'index.html';
+            });
+          },
+          onError: function(err) {
+            console.error('Card checkout error:', err);
+            alert('An error occurred during card checkout. Please try again.');
+          }
+        });
+      };
+      document.head.appendChild(script);
+    });
+  </script>
+</body>
+</html>

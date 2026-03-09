@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Original Glassware For Sale | Relm of Shellz</title>
+        <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <!-- Scrolling Header -->
+    <div class="scrolling-header">
+        <span>Welcome to Relm of Shellz - Original handcrafted glassware for sale (no prints on this page).</span>
+    </div>
+
+    <!-- Navigation Menu -->
+    <header>
+        <div class="nav-container">
+            <h1>Relm of Shellz</h1>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="art-prints.html">Art Prints</a></li>
+                    <li><a href="art-prints1.html">Gallery</a></li>
+                    <li><a href="paint-and-sip.html">Paint &amp; Sip</a></li>
+                    <li><a href="https://relmofshellz.blogspot.com/" target="_blank" rel="noopener noreferrer">Blog</a></li>
+                    <li><a href="original-glass-art.html" class="active">Original Glass Art</a></li>
+                    <li><a href="cart.html">Cart</a></li>
+                </ul>
+            </nav>
+            <button class="menu-toggle">☰</button>
+        </div>
+    </header>
+
+    <!-- Age Verification -->
+    <section class="age-gate" role="dialog" aria-modal="true" aria-labelledby="age-gate-title" aria-describedby="age-gate-desc">
+        <div class="age-box">
+            <h2 id="age-gate-title">Original Glass Art</h2>
+            <p id="age-gate-desc">Please confirm your age to proceed (21+).</p>
+            <div class="age-buttons">
+                <button type="button" id="age-confirm">I'm 21 or Older</button>
+                <button type="button" id="age-deny">I'm Under 21</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hidden Content -->
+    <section id="restricted-content">
+        <div style="text-align: center; margin: 30px 0; padding: 20px; background: rgba(255, 255, 255, 0.05); border-radius: 8px;">
+            <h2>Handcrafted Glassware For Sale | One-of-a-Kind Originals</h2>
+            <p style="font-size: 1.05em; color: #ddd; max-width: 800px; margin: 10px auto 15px;">Every piece in this collection is <strong>handcrafted from repurposed premium glass</strong> and available to purchase as original glassware. <strong>This page features glassware for sale, not prints.</strong><br><br><strong>✨ Want Something Custom?</strong> We specialize in bespoke commissions. Contact us to design your own one-of-a-kind glass art piece tailored to your vision.</p>
+            <p style="font-size: 0.95em; color: #f7c948; max-width: 860px; margin: 0 auto; line-height: 1.5;"><strong>Disclaimer:</strong> Relm of Shellz is not affiliated with, endorsed by, or sponsored by any company or brand associated with the original glass products used in our artwork.</p>
+        </div>
+        <div class="product-gallery">
+            <div class="product-card">
+                <div class="product-image-stack">
+                    <img src="/images/Dusse_Bong.jpg" alt="Amber Flow - Handcrafted Glass Art" class="product-main-image">
+                    <div class="product-thumbs">
+                        <img src="/images/Dusse_Bong.jpg" alt="Amber Flow - Handcrafted Glass Art" class="product-thumb active">
+                        <img src="/images/375ML_dusse.jpg" alt="Amber Flow - Alternate Angle" class="product-thumb">
+                        <img src="/images/375ML_1Ldusse.jpg" alt="Amber Flow - Alternate Angle 2" class="product-thumb">
+                    </div>
+                </div>
+                <h3>Amber Flow</h3>
+                <p style="margin-bottom: 5px;"><span style="display: inline-block; background: #ff5a5f; color: white; padding: 3px 10px; border-radius: 4px; font-size: 0.85em; font-weight: 600;">⚡ Only 5 Available</span></p>
+                <p>$109.00<br><small style="font-size: 0.8em; color: #999;">(Includes $25 shipping + 9% tax)</small></p>
+                <button onclick="addToCart('bong1', 'Amber Flow', 109)">Add to Cart</button>
+                <section class="piece-work-note">
+                    <h4>One-of-a-Kind Original</h4>
+                    <p>This stunning Amber Flow is a handcrafted masterpiece, meticulously created from repurposed premium glassware. Each piece is entirely unique—truly one-of-a-kind—showcasing exceptional artisan skill and attention to detail. The flowing contours and rich hues create a statement piece perfect for discerning collectors. <strong>Interested in customization?</strong> Contact us to commission your own personalized glass art design.</p>
+                </section>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image-stack">
+                    <img src="/images/375ML_1Ldusse.jpg" alt="Royal 900ml - Handcrafted Glass Art" class="product-main-image">
+                    <div class="product-thumbs">
+                        <img src="/images/375ML_1Ldusse.jpg" alt="Royal 900ml - Front View" class="product-thumb active">
+                        <img src="/images/375ML_dusse.jpg" alt="Royal 900ml - Detail View" class="product-thumb">
+                        <img src="/images/Dusse_Bong.jpg" alt="Royal 900ml - Alternate Angle" class="product-thumb">
+                    </div>
+                </div>
+                <h3>Royal 900ml</h3>
+                <p style="margin-bottom: 5px;"><span style="display: inline-block; background: #ff5a5f; color: white; padding: 3px 10px; border-radius: 4px; font-size: 0.85em; font-weight: 600;">⚡ Only 4 Available</span></p>
+                <p>$139.00<br><small style="font-size: 0.8em; color: #999;">(Includes $25 shipping + 9% tax)</small></p>
+                <button onclick="addToCart('glass-900ml-dusse', 'Royal 900ml', 139)">Add to Cart</button>
+                <section class="piece-work-note">
+                    <h4>Premium Original Series</h4>
+                    <p>Royal 900ml is a larger-format handcrafted original built for collectors who want extra presence and detail. This premium piece is finished by hand and designed to stand out as a centerpiece in any curated space.</p>
+                </section>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image-stack">
+                    <img src="/images/Hennesey_bong.jpg" alt="Reserve Collection - Handcrafted" class="product-main-image">
+                    <div class="product-thumbs">
+                        <img src="/images/Hennesey_bong.jpg" alt="Reserve Piece - Handcrafted" class="product-thumb active">
+                        <img src="/images/Hennessy_glassart.jpg" alt="Reserve Glass Art - Alternate View" class="product-thumb">
+                    </div>
+                </div>
+                <h3>Reserve Collection</h3>
+                <p style="margin-bottom: 5px;"><span style="display: inline-block; background: #ff5a5f; color: white; padding: 3px 10px; border-radius: 4px; font-size: 0.85em; font-weight: 600;">⚡ Only 4 Available</span></p>
+                <p>$158.05<br><small style="font-size: 0.8em; color: #999;">(Includes $25 shipping + 9% tax)</small></p>
+                <button onclick="addToCart('hookah1', 'Reserve Collection', 158.05)">Add to Cart</button>
+                <section class="piece-work-note">
+                    <h4>One-of-a-Kind Original</h4>
+                    <p>This single Reserve Collection card combines both the bong and glass-art variants into one handcrafted product listing. No two pieces are ever identical, and each one is finished as a collector-grade statement piece.</p>
+                </section>
+            </div>
+
+        </div>
+        <section class="product-card custom-order-card" aria-label="Custom glass commission builder">
+            <h3>Build Your Custom Glass Piece</h3>
+            <p class="custom-order-subtitle">Pick your package, choose glass art or custom pipes, and add it to cart in seconds.</p>
+            <div class="custom-order-image-wrap">
+                <img src="/images/IMG_20220304_203146_635.jpg" alt="Crystal Vision custom glass inspiration" class="custom-order-image">
+                <img src="/images/custom_pipes.jpeg" alt="Custom pipes inspiration" class="custom-order-image">
+            </div>
+            <div class="custom-order-grid">
+                <label for="custom-piece-type">Custom Piece Type</label>
+                <select id="custom-piece-type">
+                    <option value="Glass Art">Glass Art</option>
+                    <option value="Custom Pipe">Custom Pipe</option>
+                </select>
+
+                <label for="custom-glass-style">Art Style</label>
+                <select id="custom-glass-style">
+                    <option value="Abstract Flow">Abstract Flow</option>
+                    <option value="Luxury Minimal">Luxury Minimal</option>
+                    <option value="Bold Street">Bold Street</option>
+                    <option value="Nature Inspired">Nature Inspired</option>
+                </select>
+
+                <label for="custom-glass-base">Base Glass</label>
+                <select id="custom-glass-base">
+                    <option value="Premium Bottle">Premium Bottle</option>
+                    <option value="Decanter">Decanter</option>
+                    <option value="Champagne Bottle">Champagne Bottle</option>
+                    <option value="Custom Provided Piece">Custom Provided Piece</option>
+                </select>
+
+                <label for="custom-glass-finish">Finish</label>
+                <select id="custom-glass-finish">
+                    <option value="Gloss">Gloss</option>
+                    <option value="Frosted">Frosted</option>
+                    <option value="Smoked">Smoked</option>
+                    <option value="Matte">Matte</option>
+                </select>
+
+                <label for="custom-glass-colors">Color Notes</label>
+                <input id="custom-glass-colors" type="text" placeholder="Example: black, gold, emerald" maxlength="80">
+
+                <label for="custom-glass-engraving">Engraving Text (optional)</label>
+                <input id="custom-glass-engraving" type="text" placeholder="Example: Family Name / Event" maxlength="40">
+
+                <label for="custom-glass-notes">Special Notes (optional)</label>
+                <textarea id="custom-glass-notes" rows="3" placeholder="Theme, deadline, or details you want us to know."></textarea>
+            </div>
+
+            <div class="custom-order-addons">
+                <span>Add-ons</span>
+                <label><input type="checkbox" name="custom-addon" value="LED Base" data-price="12"> LED Display Base (+$12)</label>
+                <label><input type="checkbox" name="custom-addon" value="Gift Packaging" data-price="8"> Gift Packaging (+$8)</label>
+                <label><input type="checkbox" name="custom-addon" value="Rush Build" data-price="25"> Rush Build (+$25)</label>
+            </div>
+
+            <p id="custom-glass-price-preview" class="custom-order-preview">Select a package to see final pricing.</p>
+            <div class="custom-order-actions">
+                <button type="button" onclick="addCustomGlassToCart('signature')">Buy Signature Package ($149 base)</button>
+                <button type="button" class="alt" onclick="addCustomGlassToCart('collector')">Buy Collector Package ($229 base)</button>
+            </div>
+        </section>
+    </section>
+
+    <footer>
+        <p>Powered by the Relm of Shellz 2026</p>
+    </footer>
+
+    <div id="glass-modal" class="glass-modal" aria-hidden="true">
+        <button type="button" class="glass-modal-close" id="glass-modal-close" aria-label="Close image viewer">×</button>
+        <button type="button" class="glass-nav prev" id="glass-prev" aria-label="Previous image">❮</button>
+        <img id="glass-modal-image" src="" alt="Expanded glass artwork">
+        <button type="button" class="glass-nav next" id="glass-next" aria-label="Next image">❯</button>
+        <div id="glass-modal-strip" class="glass-modal-strip" aria-label="Scrollable gallery thumbnails"></div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        function getCustomGlassConfig() {
+            const pieceType = document.getElementById('custom-piece-type')?.value || 'Glass Art';
+            const style = document.getElementById('custom-glass-style')?.value || 'Custom Style';
+            const baseGlass = document.getElementById('custom-glass-base')?.value || 'Custom Base';
+            const finish = document.getElementById('custom-glass-finish')?.value || 'Gloss';
+            const colorNotes = (document.getElementById('custom-glass-colors')?.value || '').trim();
+            const engraving = (document.getElementById('custom-glass-engraving')?.value || '').trim();
+            const notes = (document.getElementById('custom-glass-notes')?.value || '').trim();
+
+            const checkedAddons = Array.from(document.querySelectorAll('input[name="custom-addon"]:checked'));
+            const addons = checkedAddons.map((input) => ({
+                name: input.value,
+                price: Number(input.dataset.price || 0)
+            }));
+            const addonTotal = addons.reduce((sum, addon) => sum + addon.price, 0);
+
+            return {
+                pieceType,
+                style,
+                baseGlass,
+                finish,
+                colorNotes,
+                engraving,
+                notes,
+                addons,
+                addonTotal
+            };
+        }
+
+        function updateCustomGlassPreview() {
+            const preview = document.getElementById('custom-glass-price-preview');
+            if (!preview) return;
+
+            const config = getCustomGlassConfig();
+            const signatureTotal = (149 + config.addonTotal).toFixed(2);
+            const collectorTotal = (229 + config.addonTotal).toFixed(2);
+            preview.textContent = `Live total: Signature $${signatureTotal} | Collector $${collectorTotal}`;
+        }
+
+        function addCustomGlassToCart(packageType) {
+            const packageMap = {
+                signature: { id: 'custom-glass-signature', title: 'Custom Glass Signature', basePrice: 149 },
+                collector: { id: 'custom-glass-collector', title: 'Custom Glass Collector', basePrice: 229 }
+            };
+
+            const selected = packageMap[packageType];
+            if (!selected) return;
+
+            const config = getCustomGlassConfig();
+            const finalPrice = Number((selected.basePrice + config.addonTotal).toFixed(2));
+
+            const details = [
+                config.pieceType,
+                config.style,
+                config.baseGlass,
+                config.finish,
+                config.colorNotes ? `Colors: ${config.colorNotes}` : '',
+                config.engraving ? `Engraving: ${config.engraving}` : '',
+                config.addons.length ? `Add-ons: ${config.addons.map(addon => addon.name).join(', ')}` : '',
+                config.notes ? `Notes: ${config.notes.slice(0, 40)}` : ''
+            ].filter(Boolean).join(' | ');
+
+            const itemName = `${selected.title} (${details})`;
+            addToCart(selected.id, itemName, finalPrice);
+            updateCustomGlassPreview();
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            const customInputs = document.querySelectorAll(
+                '#custom-piece-type, #custom-glass-style, #custom-glass-base, #custom-glass-finish, #custom-glass-colors, #custom-glass-engraving, #custom-glass-notes, input[name="custom-addon"]'
+            );
+            customInputs.forEach((input) => {
+                input.addEventListener('input', updateCustomGlassPreview);
+                input.addEventListener('change', updateCustomGlassPreview);
+            });
+            updateCustomGlassPreview();
+        });
+
+        document.addEventListener('DOMContentLoaded', () => {
+            const modal = document.getElementById('glass-modal');
+            const modalImage = document.getElementById('glass-modal-image');
+            const modalStrip = document.getElementById('glass-modal-strip');
+            const closeBtn = document.getElementById('glass-modal-close');
+            const prevBtn = document.getElementById('glass-prev');
+            const nextBtn = document.getElementById('glass-next');
+
+            let activeCard = null;
+            let activeIndex = 0;
+
+            const isModalOpen = () => modal && modal.style.display === 'flex';
+
+            const updateCardImage = (card, index) => {
+                if (!card) return;
+                const mainImage = card.querySelector('.product-main-image');
+                const thumbs = Array.from(card.querySelectorAll('.product-thumb'));
+                if (!mainImage || !thumbs.length) return;
+
+                const safeIndex = ((index % thumbs.length) + thumbs.length) % thumbs.length;
+                const selected = thumbs[safeIndex];
+                mainImage.src = selected.src;
+                mainImage.alt = selected.alt;
+                thumbs.forEach((thumb, i) => thumb.classList.toggle('active', i === safeIndex));
+                card.dataset.activeIndex = String(safeIndex);
+            };
+
+            const renderModalStrip = (thumbs, index) => {
+                if (!modalStrip) return;
+                modalStrip.innerHTML = '';
+                thumbs.forEach((thumb, i) => {
+                    const item = document.createElement('img');
+                    item.className = 'glass-modal-thumb';
+                    item.src = thumb.src;
+                    item.alt = thumb.alt;
+                    item.addEventListener('click', () => showInModal(i));
+                    modalStrip.appendChild(item);
+                });
+                highlightModalThumb(index);
+            };
+
+            const highlightModalThumb = (index) => {
+                if (!modalStrip) return;
+                const thumbs = Array.from(modalStrip.querySelectorAll('.glass-modal-thumb'));
+                thumbs.forEach((thumb, i) => thumb.classList.toggle('active', i === index));
+                const current = thumbs[index];
+                if (current) current.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
+            };
+
+            const showInModal = (index) => {
+                if (!activeCard || !modalImage) return;
+                const thumbs = Array.from(activeCard.querySelectorAll('.product-thumb'));
+                if (!thumbs.length) return;
+
+                activeIndex = ((index % thumbs.length) + thumbs.length) % thumbs.length;
+                const selected = thumbs[activeIndex];
+                modalImage.src = selected.src;
+                modalImage.alt = selected.alt;
+                highlightModalThumb(activeIndex);
+                updateCardImage(activeCard, activeIndex);
+            };
+
+            const openModal = (card, index) => {
+                if (!modal || !modalImage) return;
+                activeCard = card;
+                const thumbs = Array.from(card.querySelectorAll('.product-thumb'));
+                renderModalStrip(thumbs, index);
+                showInModal(index);
+                modal.style.display = 'flex';
+                modal.setAttribute('aria-hidden', 'false');
+                document.body.style.overflow = 'hidden';
+            };
+
+            const closeModal = () => {
+                if (!modal) return;
+                modal.style.display = 'none';
+                modal.setAttribute('aria-hidden', 'true');
+                document.body.style.overflow = '';
+                activeCard = null;
+            };
+
+            document.querySelectorAll('.product-thumbs').forEach((thumbGroup) => {
+                thumbGroup.addEventListener('click', (event) => {
+                    const target = event.target;
+                    if (!(target instanceof HTMLImageElement) || !target.classList.contains('product-thumb')) {
+                        return;
+                    }
+
+                    const card = target.closest('.product-card');
+                    const mainImage = card ? card.querySelector('.product-main-image') : null;
+                    if (!mainImage) {
+                        return;
+                    }
+
+                    const thumbs = Array.from(thumbGroup.querySelectorAll('.product-thumb'));
+                    const index = thumbs.indexOf(target);
+                    updateCardImage(card, index);
+                    if (isModalOpen() && activeCard === card) {
+                        showInModal(index);
+                    }
+                });
+            });
+
+            document.querySelectorAll('.product-card').forEach((card) => {
+                const mainImage = card.querySelector('.product-main-image');
+                const thumbs = Array.from(card.querySelectorAll('.product-thumb'));
+                const initialIndex = Math.max(thumbs.findIndex((thumb) => thumb.classList.contains('active')), 0);
+                updateCardImage(card, initialIndex);
+
+                if (mainImage) {
+                    mainImage.addEventListener('click', () => {
+                        const index = Number(card.dataset.activeIndex || '0');
+                        openModal(card, index);
+                    });
+                }
+
+            });
+
+            if (closeBtn) closeBtn.addEventListener('click', closeModal);
+            if (prevBtn) prevBtn.addEventListener('click', () => showInModal(activeIndex - 1));
+            if (nextBtn) nextBtn.addEventListener('click', () => showInModal(activeIndex + 1));
+            if (modal) {
+                modal.addEventListener('click', (event) => {
+                    if (event.target === modal) closeModal();
+                });
+            }
+
+            document.addEventListener('keydown', (event) => {
+                if (!isModalOpen()) return;
+                if (event.key === 'Escape') closeModal();
+                if (event.key === 'ArrowLeft') showInModal(activeIndex - 1);
+                if (event.key === 'ArrowRight') showInModal(activeIndex + 1);
+            });
+        });
+    </script>
+    <!-- Age-gate behavior handled centrally in script.js -->
+</body>
+</html>

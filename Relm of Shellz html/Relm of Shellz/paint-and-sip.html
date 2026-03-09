@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Paint & Sip | Relm of Shellz</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="scrolling-header">
+        <span>Paint, Sip, and Experience the Relm of Shellz Live</span>
+    </div>
+
+    <header>
+        <div class="nav-container">
+            <h1>Relm of Shellz</h1>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="art-prints.html">Art Prints</a></li>
+                    <li><a href="art-prints1.html">Gallery</a></li>
+                    <li><a href="paint-and-sip.html" class="active">Paint &amp; Sip</a></li>
+                    <li><a href="https://relmofshellz.blogspot.com/" target="_blank" rel="noopener noreferrer">Blog</a></li>
+                    <li><a href="original-glass-art.html">Original Glass Art</a></li>
+                    <li><a href="cart.html">Cart</a></li>
+                </ul>
+            </nav>
+            <button class="menu-toggle">☰</button>
+        </div>
+    </header>
+
+    <section class="art-prints-gallery">
+        <h2>Paint &amp; Sip Events</h2>
+        <p class="piece-work-note" style="max-width: 900px; margin: 0 auto 16px;">
+            Join us for an exclusive opportunity to have an unforgettable experience with
+            live music, food, painting, games, and more.
+            Reserve your spot now. Spaces are limited to <strong>25 guests per event</strong>.
+        </p>
+
+        <div class="scrollable-gallery">
+            <div class="gallery-card" style="width: 320px;">
+                <img src="/images/Abstract2.jpg" alt="Paint and Sip Event 1" />
+                <h3>Paint &amp; Sip - Event 1</h3>
+                <p>Date &amp; Time: TBA</p>
+                <p>Live music, food, painting, games, and more.</p>
+                <div class="buy-controls">
+                    <label for="ps-qty-apr">Tickets:</label>
+                    <input id="ps-qty-apr" type="number" min="1" max="25" value="1" />
+                    <button onclick="addEventTickets('apr2026', 'Paint & Sip - Event 1', 'ps-qty-apr')">Reserve Your Spot</button>
+                </div>
+            </div>
+
+            <div class="gallery-card" style="width: 320px;">
+                <img src="/images/Abstract3.jpg" alt="Paint and Sip Event 2" />
+                <h3>Paint &amp; Sip - Event 2</h3>
+                <p>Date &amp; Time: TBA</p>
+                <p>Live music, food, painting, games, and more.</p>
+                <div class="buy-controls">
+                    <label for="ps-qty-may">Tickets:</label>
+                    <input id="ps-qty-may" type="number" min="1" max="25" value="1" />
+                    <button onclick="addEventTickets('may2026', 'Paint & Sip - Event 2', 'ps-qty-may')">Reserve Your Spot</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section style="text-align: center; padding: 40px 20px; background: rgba(255, 255, 255, 0.05); margin: 40px auto; max-width: 800px; border-radius: 8px;">
+        <h2 style="margin-bottom: 20px;">Questions or Custom Requests?</h2>
+        <p style="margin-bottom: 30px; font-size: 1.05em; color: #ddd;">Want to book a private event or have questions about our Paint & Sip experiences? We'd love to hear from you!</p>
+        <div style="display: flex; flex-wrap: wrap; gap: 20px; justify-content: center; align-items: center;">
+            <a href="mailto:relmofshellz@gmail.com" style="display: inline-flex; align-items: center; gap: 10px; padding: 12px 24px; background: #ff5a5f; color: white; text-decoration: none; border-radius: 6px; font-weight: 600; transition: background 0.3s ease;">
+                <span>📧</span> relmofshellz@gmail.com
+            </a>
+            <a href="https://www.instagram.com/relmofshellz" target="_blank" rel="noopener noreferrer" style="display: inline-flex; align-items: center; gap: 10px; padding: 12px 24px; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; text-decoration: none; border-radius: 6px; font-weight: 600; transition: opacity 0.3s ease;">
+                <span>📷</span> @relmofshellz
+            </a>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Relm of Shellz</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

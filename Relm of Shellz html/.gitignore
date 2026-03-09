@@ -1,0 +1,31 @@
+# Environment variables - DO NOT COMMIT
+.env
+.env.server-live
+.env.sandbox.backup.*
+.env.local
+.env.*.local
+encrypted_images/
+.env.enc
+orders/*.json
+*.zip
+*.bak
+# Dependencies
+node_modules/
+package-lock.json
+
+# Logs
+*.log
+server.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test files (optional to exclude)
+test-*.sh
+verify-*.sh

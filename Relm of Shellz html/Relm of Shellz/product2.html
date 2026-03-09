@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Original Art | Relm of Shellz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Scrolling Header -->
+    <div class="scrolling-header">
+        <span>Welcome to the Relm of Shellz</span>
+    </div>
+
+    <!-- Navigation Menu -->
+    <header>
+        <div class="nav-container">
+            <h1>Relm of Shellz</h1>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="art-prints.html">Art Prints</a></li>
+                    <li><a href="paint-and-sip.html">Paint &amp; Sip</a></li>
+                    <li><a href="https://relmofshellz.blogspot.com/" target="_blank" rel="noopener noreferrer">Blog</a></li>
+                    <li><a href="original-glass-art.html">Original Glass Art</a></li>
+                    <li><a href="cart.html">Cart</a></li>
+                </ul>
+            </nav>
+            <button class="menu-toggle">☰ Menu</button>
+        </div>
+    </header>
+
+    <!-- Art Section -->
+    <section class="product-gallery">
+        <div class="product-card">
+            <img src="/images/blu.jpg" alt="Original Art 1">
+            <h3>Blu</h3>
+            <div class="buy-controls">
+                <label for="size-blu-product2">Size:</label>
+                <select id="size-blu-product2">
+                    <option value="250">Large Print - $250</option>
+                    <option value="125">Medium Print - $125</option>
+                </select>
+                <button onclick="addToCart('blu','Blu', Number(document.getElementById('size-blu-product2').value))">Add to Cart</button>
+            </div>
+        </div>
+        <!-- Add other product cards as needed -->
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        Powered by the Relm of Shellz © 2026
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>

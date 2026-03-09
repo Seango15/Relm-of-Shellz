@@ -1,0 +1,20 @@
+{
+  "name": "ppcp-starter-node",
+  "version": "1.0.0",
+  "description": "Starter code for a Node.js app for PayPal Complete Payments - Standard Checkout",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "start:secure": "node start.mjs",
+    "encrypt-env": "echo 'Use openssl to encrypt .env into .env.enc; see TESTING.md'",
+    "verify:deploy": "bash verify-deployment.sh",
+    "verify:node": "node --check index.js"
+  },
+  "dependencies": {
+    "compression": "^1.8.1",
+    "dotenv": "^10.0.0",
+    "express": "^4.17.1",
+    "node-fetch": "^3.1.0"
+  }
+}

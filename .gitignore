@@ -1,0 +1,9 @@
+# Local backup artifacts
+*.zip
+*.tar
+*.gz
+*.7z
+*.rar
+
+# Local helper directory
+.noop/

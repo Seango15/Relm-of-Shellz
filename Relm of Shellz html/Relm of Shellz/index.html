@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="paypal-client-id" content="AW-H1-_DvQoocCAdhxXt_GXY0TIyZ_Wr8euq9YBzORAK_6dnSO7VI4JlBThKha7hwz9vgNnZqJ-irOYA" />
+    <!-- Protected token is no longer embedded. Token is fetched at runtime for better security. -->
+    <title>Original Art | Relm of Shellz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Scrolling Header -->
+    <div class="scrolling-header">
+        <span>Welcome to the Relm of Shellz — Explore Our Unique Artworks and Prints!</span>
+    </div>
+
+    <!-- Navigation Menu -->
+    <header>
+        <div class="nav-container">
+            <h1>Relm of Shellz</h1>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="art-prints.html">Art Prints</a></li>
+                    <li><a href="art-prints1.html">Gallery</a></li>
+                    <li><a href="paint-and-sip.html">Paint &amp; Sip</a></li>
+                    <li><a href="https://relmofshellz.blogspot.com/" target="_blank" rel="noopener noreferrer">Blog</a></li>
+                    <li><a href="original-glass-art.html">Original Glass Art</a></li>
+                    <li><a href="cart.html">Cart</a></li>
+                </ul>
+            </nav>
+            <button class="menu-toggle">☰ Menu</button>
+        </div>
+    </header>
+
+    <!-- Product Section -->
+    <section class="product-gallery">
+        <h2>Explore Our Original Art</h2>
+        <div class="row">
+            <div class="product-card">
+                <a href="product-orignial1.html">
+                    <canvas class="protected-thumb" data-file="Abstract1.jpg" width="360" height="240" aria-label="Original Art 1"></canvas>
+                </a>
+                <h3>Unbound</h3>
+                <p>$500</p>
+                <div class="buy-controls">
+                    <p><strong>Size:</strong> 16x20"</p>
+                    <button onclick="addToCart('art1', 'Unbound', 500)">Add to Cart</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <a href="product-orignial2.html">
+                    <canvas class="protected-thumb" data-file="Abstract2.jpg" width="360" height="240" aria-label="Original Art 2"></canvas>
+                </a>
+                <h3>Really Reality</h3>
+                <p>$750</p>
+                <div class="buy-controls">
+                    <p><strong>Size:</strong> 16x20"</p>
+                    <button onclick="addToCart('art2', 'Really Reality', 750)">Add to Cart</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <a href="product-orignial3.html">
+                    <canvas class="protected-thumb" data-file="Abstract3.jpg" width="360" height="240" aria-label="Original Art 3"></canvas>
+                </a>
+                <h3>Outstanding</h3>
+                <p>$600</p>
+                <div class="buy-controls">
+                    <p><strong>Size:</strong> 16x20"</p>
+                    <button onclick="addToCart('art3', 'Outstanding', 600)">Add to Cart</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <a href="product-orignial4.html">
+                    <canvas class="protected-thumb" data-file="Abstract4.jpg" width="360" height="240" aria-label="Original Art 4"></canvas>
+                </a>
+                <h3>Run</h3>
+                <p>$650</p>
+                <div class="buy-controls">
+                    <p><strong>Size:</strong> 16x20"</p>
+                    <button onclick="addToCart('art4', 'Run', 650)">Add to Cart</button>
+                </div>
+            </div>
+            <div class="product-card">
+                <a href="product-orignial5.html">
+                    <canvas class="protected-thumb" data-file="Abstract5.jpg" width="360" height="240" aria-label="Original Art 5"></canvas>
+                </a>
+                <h3>Ultra Penthink</h3>
+                <p>$700</p>
+                <div class="buy-controls">
+                    <p><strong>Size:</strong> 16x20"</p>
+                    <button onclick="addToCart('art5', 'Ultra Penthink', 700)">Add to Cart</button>
+                </div>
+            </div>
+            <!-- Repeat for other artworks -->
+        </div>
+    </section>
+
+    <!-- Featured Prints Section -->
+    <section class="bottom-gallery">
+        <h2>Featured Prints</h2>
+        <div class="scrollable-gallery">
+            <div class="gallery-card">
+                <canvas class="protected-thumb" data-file="blu.jpg" id="canvas-blu" width="200" height="150" aria-label="Gallery Image 1" onclick="showModal('blu.jpg')" role="button" tabindex="0"></canvas>
+                <div class="buy-controls">
+                    <label for="size-blu">Size:</label>
+                    <select id="size-blu">
+                        <option value="75">4x5 - $75</option>
+                        <option value="100">5x7 - $100</option>
+                        <option value="150">8x10 - $150</option>
+                        <option value="225">11x17 - $225</option>
+                        <option value="300">16x20 - $300</option>
+                    </select>
+                    <button onclick="addToCart('blu','Blu', Number(document.getElementById('size-blu').value))">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="gallery-card">
+                <canvas class="protected-thumb" data-file="nipsey2.jpg" id="index-canvas-nipsey2" width="200" height="150" aria-label="Gallery Image 2" onclick="showModal('nipsey2.jpg')" role="button" tabindex="0"></canvas>
+                <div class="buy-controls">
+                    <label for="index-size-nipsey2">Size:</label>
+                    <select id="index-size-nipsey2">
+                        <option value="75">4x5 - $75</option>
+                        <option value="100">5x7 - $100</option>
+                        <option value="150">8x10 - $150</option>
+                        <option value="225">11x17 - $225</option>
+                        <option value="300">16x20 - $300</option>
+                    </select>
+                    <button onclick="addToCart('nipsey2','Nipsey Blue', Number(document.getElementById('index-size-nipsey2').value))">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="gallery-card">
+                <canvas class="protected-thumb" data-file="Phante.jpg" id="canvas-phante" width="200" height="150" aria-label="Gallery Image 3" onclick="showModal('Phante.jpg')" role="button" tabindex="0"></canvas>
+                <div class="buy-controls">
+                    <label for="size-phante">Size:</label>
+                    <select id="size-phante">
+                        <option value="75">4x5 - $75</option>
+                        <option value="100">5x7 - $100</option>
+                        <option value="150">8x10 - $150</option>
+                        <option value="225">11x17 - $225</option>
+                        <option value="300">16x20 - $300</option>
+                    </select>
+                    <button onclick="addToCart('phante','Phante', Number(document.getElementById('size-phante').value))">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="gallery-card">
+                <canvas class="protected-thumb" data-file="Roddy.jpg" id="index-canvas-roddy" width="200" height="150" aria-label="Gallery Image 4" onclick="showModal('Roddy.jpg')" role="button" tabindex="0"></canvas>
+                <div class="buy-controls">
+                    <label for="index-size-roddy">Size:</label>
+                    <select id="index-size-roddy">
+                        <option value="75">4x5 - $75</option>
+                        <option value="100">5x7 - $100</option>
+                        <option value="150">8x10 - $150</option>
+                        <option value="225">11x17 - $225</option>
+                        <option value="300">16x20 - $300</option>
+                    </select>
+                    <button onclick="addToCart('roddy','Roddy', Number(document.getElementById('index-size-roddy').value))">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="gallery-card">
+                <canvas class="protected-thumb" data-file="ElZebrae.jpg" id="canvas-zebra" width="200" height="150" aria-label="Gallery Image 5" onclick="showModal('ElZebrae.jpg')" role="button" tabindex="0"></canvas>
+                <div class="buy-controls">
+                    <label for="size-zebra">Size:</label>
+                    <select id="size-zebra">
+                        <option value="75">4x5 - $75</option>
+                        <option value="100">5x7 - $100</option>
+                        <option value="150">8x10 - $150</option>
+                        <option value="225">11x17 - $225</option>
+                        <option value="300">16x20 - $300</option>
+                    </select>
+                    <button onclick="addToCart('zebra','Zebra', Number(document.getElementById('size-zebra').value))">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="gallery-card">
+                <canvas class="protected-thumb" data-file="LeopardsPounce.jpg" id="canvas-leopardspounce" width="200" height="150" aria-label="Gallery Image 6" onclick="showModal('LeopardsPounce.jpg')" role="button" tabindex="0"></canvas>
+                <div class="buy-controls">
+                    <label for="size-leopardspounce">Size:</label>
+                    <select id="size-leopardspounce">
+                        <option value="75">4x5 - $75</option>
+                        <option value="100">5x7 - $100</option>
+                        <option value="150">8x10 - $150</option>
+                        <option value="225">11x17 - $225</option>
+                        <option value="300">16x20 - $300</option>
+                    </select>
+                    <button onclick="addToCart('leopardspounce','Leopard Spounce', Number(document.getElementById('size-leopardspounce').value))">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="gallery-card">
+                <canvas class="protected-thumb" data-file="baby.jpg" id="canvas-baby" width="200" height="150" aria-label="Gallery Image 7" onclick="showModal('baby.jpg')" role="button" tabindex="0"></canvas>
+                <div class="buy-controls">
+                    <label for="size-baby">Size:</label>
+                    <select id="size-baby">
+                        <option value="75">4x5 - $75</option>
+                        <option value="100">5x7 - $100</option>
+                        <option value="150">8x10 - $150</option>
+                        <option value="225">11x17 - $225</option>
+                        <option value="300">16x20 - $300</option>
+                    </select>
+                    <button onclick="addToCart('baby','Baby', Number(document.getElementById('size-baby').value))">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="gallery-card">
+                <canvas class="protected-thumb" data-file="BEAUTY.jpg" id="index-canvas-beauty" width="200" height="150" aria-label="Gallery Image 8" onclick="showModal('BEAUTY.jpg')" role="button" tabindex="0"></canvas>
+                <div class="buy-controls">
+                    <label for="index-size-beauty">Size:</label>
+                    <select id="index-size-beauty">
+                        <option value="75">4x5 - $75</option>
+                        <option value="100">5x7 - $100</option>
+                        <option value="150">8x10 - $150</option>
+                        <option value="225">11x17 - $225</option>
+                        <option value="300">16x20 - $300</option>
+                    </select>
+                    <button onclick="addToCart('beauty','Beauty', Number(document.getElementById('index-size-beauty').value))">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="gallery-card">
+                <canvas class="protected-thumb" data-file="Tiger.jpg" id="index-canvas-tiger" width="200" height="150" aria-label="Tiger artwork" onclick="showModal('Tiger.jpg')" role="button" tabindex="0"></canvas>
+                <div class="buy-controls">
+                    <p style="margin: 0 0 10px; font-weight: 700; color: #c0392b;">Coming Soon - Not For Sale</p>
+                    <label for="index-size-tiger" style="opacity: 0.55;">Size:</label>
+                    <select id="index-size-tiger" disabled style="opacity: 0.55; cursor: not-allowed;">
+                        <option value="150">8x10 - $150</option>
+                        <option value="225">11x17 - $225</option>
+                        <option value="300">16x20 - $300</option>
+                    </select>
+                    <button type="button" disabled style="opacity: 0.55; cursor: not-allowed;">Not For Sale</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Protected thumbnails for cart/featured area -->
+    <div id="protected-thumbs" class="protected-thumbs">
+        <canvas id="cart-thumb-art1" width="240" height="160" aria-label="Artwork 1 thumbnail"></canvas>
+        <canvas id="cart-thumb-art2" width="240" height="160" aria-label="Artwork 2 thumbnail"></canvas>
+    </div>
+
+    <div id="modal" class="modal">
+        <span class="modal-close" onclick="closeModal()">x</span>
+        <img id="modal-image" src="" alt="Enlarged Art">
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Powered by The Relm Of Shellz. All Rights Reserved.</p>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Really Reality | Relm of Shellz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="scrolling-header">
+        <span>Welcome to the Relm of Shellz - Explore Our Unique Artworks and Prints!</span>
+    </div>
+
+    <header>
+        <div class="nav-container">
+            <h1>Relm of Shellz</h1>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="art-prints.html">Art Prints</a></li>
+                    <li><a href="https://relmofshellz.blogspot.com/" target="_blank" rel="noopener noreferrer">Blog</a></li>
+                    <li><a href="original-glass-art.html">Original Glass Art</a></li>
+                    <li><a href="cart.html">Cart</a></li>
+                </ul>
+            </nav>
+            <button class="menu-toggle">☰</button>
+        </div>
+    </header>
+
+    <section class="product-details">
+        <div class="product-container">
+            <img src="/images/Abstract2.jpg" alt="Really Reality" class="product-image" onclick="showModal('Abstract2.jpg')" role="button" tabindex="0">
+            <div class="product-info">
+                <h2>Really Reality</h2>
+                <p><strong>Price:</strong></p>
+                <div class="buy-controls">
+                    <p><strong>Price:</strong> $750</p>
+                    <p><strong>Size:</strong> 16x20"</p>
+                    <button onclick="addToCart('art2','Really Reality', 750)">Add to Cart</button>
+                </div>
+                <p>
+                    Really Reality is rooted in the idea that we know very little about what we think is real versus fake. Really Reality challenges certainty, asking the viewer to question what is seen, what is assumed, and what is truly known beneath the surface.
+                </p>
+                <p><strong>Artist:</strong> Shellz</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Powered by The Relm Of Shellz. All Rights Reserved.</p>
+    </footer>
+
+    <div id="modal" class="modal">
+        <span class="modal-close" onclick="closeModal()">x</span>
+        <img id="modal-image" src="" alt="Enlarged Art">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

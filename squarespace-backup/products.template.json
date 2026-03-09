@@ -1,0 +1,30 @@
+{
+  "art1": {
+    "name": "Unbound",
+    "squarespaceCheckoutUrl": "https://YOUR-SQUARESPACE-DOMAIN.squarespace.com/product/unbound?format=checkout"
+  },
+  "art2": {
+    "name": "Really Reality",
+    "squarespaceCheckoutUrl": "https://YOUR-SQUARESPACE-DOMAIN.squarespace.com/product/really-reality?format=checkout"
+  },
+  "art3": {
+    "name": "Outstanding",
+    "squarespaceCheckoutUrl": "https://YOUR-SQUARESPACE-DOMAIN.squarespace.com/product/outstanding?format=checkout"
+  },
+  "art4": {
+    "name": "Run",
+    "squarespaceCheckoutUrl": "https://YOUR-SQUARESPACE-DOMAIN.squarespace.com/product/run?format=checkout"
+  },
+  "art5": {
+    "name": "Ultra Penthink",
+    "squarespaceCheckoutUrl": "https://YOUR-SQUARESPACE-DOMAIN.squarespace.com/product/ultra-penthink?format=checkout"
+  },
+  "nipsey2": {
+    "name": "Nipsey Blue",
+    "squarespaceCheckoutUrl": "https://YOUR-SQUARESPACE-DOMAIN.squarespace.com/product/nipsey-blue?format=checkout"
+  },
+  "printnotorious": {
+    "name": "Notorious",
+    "squarespaceCheckoutUrl": "https://YOUR-SQUARESPACE-DOMAIN.squarespace.com/product/notorious-print?format=checkout"
+  }
+}
