@@ -1,10 +1,31 @@
+/* Artwork hover effect */
+.artwork {
+  transition: transform 0.4s ease;
+}
+
+.artwork:hover {
+  transform: scale(1.05);
+}
 /* ===== Base Styles ===== */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&family=Playfair+Display:wght@400;700&display=swap');
+
 body {
-  font-family: Arial, sans-serif;
+  font-family: 'Montserrat', sans-serif;
   margin: 0;
   padding: clamp(96px, 10vh, 220px) 0 0 0; /* responsive top padding to account for header */
-  background-color: #f9f9f9;
+  background: #ffffff;
+  color: #111;
   line-height: 1;
+}
+
+h1, h2, h3 {
+  font-family: 'Playfair Display', serif;
+}
+
+/* Gallery dark theme override */
+.gallery-body {
+  background: #0f0f0f !important;
+  color: white !important;
 }
 @keyframes scroll-left {
   0% { transform: translateX(100vw); }
@@ -653,7 +674,26 @@ footer p {
 .gallery-card { text-align: center; background: #fff; padding: 8px; border-radius: 8px; border: 1px solid #eee; }
 .gallery-card canvas, .gallery-card img { display:block; margin: 0 auto 8px; border-radius:6px; }
 .gallery-card .buy-controls { display:flex; gap:8px; align-items:center; justify-content:center; }
-.gallery-card .buy-controls select { padding:6px; border-radius:4px; }
+.gallery-card .buy-controls select {
+  min-height: 42px;
+  min-width: 185px;
+  padding: 10px 38px 10px 12px;
+  border: 1px solid #c9c9c9;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.3;
+  color: #1f1f1f;
+  background-color: #fff;
+  appearance: none;
+  -webkit-appearance: none;
+  cursor: pointer;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+  background-image: linear-gradient(45deg, transparent 50%, #666 50%), linear-gradient(135deg, #666 50%, transparent 50%), linear-gradient(to right, #f3f3f3, #f3f3f3);
+  background-position: calc(100% - 18px) calc(50% + 1px), calc(100% - 12px) calc(50% + 1px), calc(100% - 36px) 0.45em;
+  background-size: 6px 6px, 6px 6px, 1px 1.9em;
+  background-repeat: no-repeat;
+}
 .gallery-card .buy-controls button { background:#ff5a5f; color:#fff; border:none; padding:6px 10px; border-radius:4px; cursor:pointer }
 .gallery-card .buy-controls button:hover { background:#e04848 }
 
@@ -854,11 +894,47 @@ footer p {
 }
 
 .buy-controls select {
-  padding: 8px 12px;
-  border: 1px solid #ddd;
-  border-radius: 4px;
+  min-height: 42px;
+  min-width: 185px;
+  padding: 10px 38px 10px 12px;
+  border: 1px solid #c9c9c9;
+  border-radius: 10px;
   font-size: 14px;
-  background: white;
+  font-weight: 600;
+  color: #1f1f1f;
+  background-color: #fff;
+  appearance: none;
+  -webkit-appearance: none;
+  cursor: pointer;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+  background-image: linear-gradient(45deg, transparent 50%, #666 50%), linear-gradient(135deg, #666 50%, transparent 50%), linear-gradient(to right, #f3f3f3, #f3f3f3);
+  background-position: calc(100% - 18px) calc(50% + 1px), calc(100% - 12px) calc(50% + 1px), calc(100% - 36px) 0.45em;
+  background-size: 6px 6px, 6px 6px, 1px 1.9em;
+  background-repeat: no-repeat;
+}
+
+.buy-controls select:hover,
+.gallery-card .buy-controls select:hover {
+  border-color: #9e9e9e;
+}
+
+.buy-controls select:focus,
+.buy-controls select:focus-visible,
+.gallery-card .buy-controls select:focus,
+.gallery-card .buy-controls select:focus-visible {
+  outline: 2px solid #ff5a5f;
+  outline-offset: 1px;
+  border-color: #ff5a5f;
+  box-shadow: 0 0 0 3px rgba(255, 90, 95, 0.22);
+}
+
+.buy-controls select:disabled,
+.gallery-card .buy-controls select:disabled {
+  cursor: not-allowed;
+  color: #777;
+  background-color: #f4f4f4;
+  border-color: #d8d8d8;
+  box-shadow: none;
 }
 
 .buy-controls button {

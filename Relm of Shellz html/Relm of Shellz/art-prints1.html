@@ -6,7 +6,7 @@
     <title>Gallery | Relm of Shellz</title>
     <link rel="stylesheet" href="style.css" />
 </head>
-<body>
+<body class="gallery-body">
     <!-- Scrolling Header -->
     <div class="scrolling-header">
         <span>Welcome to the Relm of Shellz — Explore Our Unique Artworks and Prints!</span>
@@ -34,7 +34,7 @@
         <h2>Gallery</h2>
         <div class="scrollable-gallery">
             <div class="gallery-card">
-                <img src="/images/nipsey2.jpg" alt="Nipsey Blue" onclick="showModal('nipsey2.jpg')">
+                <img class="artwork" src="/images/nipsey2.jpg" alt="Nipsey Blue" onclick="showModal('nipsey2.jpg')">
                 <div class="buy-controls">
                     <label for="g1-size-nipsey2">Size:</label>
                     <select id="g1-size-nipsey2">
@@ -56,7 +56,7 @@
             </div>
 
             <div class="gallery-card">
-                <img src="/images/BEAUTY.jpg" alt="Essence of Beauty" onclick="showModal('BEAUTY.jpg')">
+                <img class="artwork" src="/images/BEAUTY.jpg" alt="Essence of Beauty" onclick="showModal('BEAUTY.jpg')">
                 <div class="buy-controls">
                     <label for="g1-size-beauty">Size:</label>
                     <select id="g1-size-beauty">
@@ -78,14 +78,10 @@
             </div>
 
             <div class="gallery-card">
-                <img src="/images/night vision.jpg" alt="Malcolm X" onclick="showModal('night vision.jpg')">
+                <img class="artwork" src="/images/night vision.jpg" alt="Malcolm X" onclick="showModal('night vision.jpg')">
                 <div class="buy-controls">
                     <label for="g1-size-malcolm">Size:</label>
                     <select id="g1-size-malcolm">
-                        <option value="192">16x20 Paper - $192</option>
-                        <option value="269">16x20 Canvas - $269</option>
-                        <option value="92.40">11x14 Paper - $92.40</option>
-                        <option value="129">11x14 Canvas - $129</option>
                         <option value="48">8x10 Paper - $48</option>
                         <option value="67">8x10 Canvas - $67</option>
                         <option value="21">5x7 Paper - $21</option>
@@ -96,7 +92,7 @@
             </div>
 
             <div class="gallery-card">
-                <img src="/images/Phante.jpg" alt="Tupac" onclick="showModal('Phante.jpg')">
+                <img class="artwork" src="/images/Phante.jpg" alt="Tupac" onclick="showModal('Phante.jpg')">
                 <div class="buy-controls">
                     <label for="g1-size-tupac">Size:</label>
                     <select id="g1-size-tupac">
@@ -114,7 +110,7 @@
             </div>
 
             <div class="gallery-card">
-                <img src="/images/Roddy.jpg" alt="Roddy Ricch" onclick="showModal('Roddy.jpg')">
+                <img class="artwork" src="/images/Roddy.jpg" alt="Roddy Ricch" onclick="showModal('Roddy.jpg')">
                 <div class="buy-controls">
                     <label for="g1-size-roddy">Size:</label>
                     <select id="g1-size-roddy">
@@ -132,25 +128,19 @@
             </div>
 
             <div class="gallery-card">
-                <img src="/images/LeopardsPounce.jpg" alt="Pounce" onclick="showModal('LeopardsPounce.jpg')">
+                <img class="artwork" src="/images/LeopardsPounce.jpg" alt="Pounce" onclick="showModal('LeopardsPounce.jpg')">
                 <div class="buy-controls">
                     <label for="g1-size-pounce">Size:</label>
                     <select id="g1-size-pounce">
-                        <option value="192">16x20 Paper - $192</option>
-                        <option value="269">16x20 Canvas - $269</option>
-                        <option value="92.40">11x14 Paper - $92.40</option>
-                        <option value="129">11x14 Canvas - $129</option>
                         <option value="48">8x10 Paper - $48</option>
-                        <option value="67">8x10 Canvas - $67</option>
                         <option value="21">5x7 Paper - $21</option>
-                        <option value="29">5x7 Canvas - $29</option>
                     </select>
                     <button onclick="addToCart('image009','Pounce', Number(document.getElementById('g1-size-pounce').value))">Add to Cart</button>
                 </div>
             </div>
 
             <div class="gallery-card">
-                <img src="/images/Tiger.jpg" alt="Tiger" onclick="showModal('Tiger.jpg')">
+                <img class="artwork" src="/images/Tiger.jpg" alt="Tiger" onclick="showModal('Tiger.jpg')">
                 <div class="buy-controls">
                     <p style="margin: 0 0 10px; font-weight: 700; color: #c0392b;">Coming Soon - Not For Sale</p>
                     <label for="g1-size-tiger" style="opacity: 0.55;">Size:</label>
